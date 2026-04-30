@@ -412,25 +412,31 @@ footer {
   h2 { font-size: 28px; }
   
   .games-grid { 
-    grid-template-columns: repeat(3, 1fr); 
-    gap: 10px; 
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 15px; 
     margin-top: 15px;
   }
   
   .game-card {
-    padding: 6px;
-    box-shadow: 3px 3px 0 var(--border);
+    padding: 10px;
+    box-shadow: 4px 4px 0 var(--border);
+  }
+
+  .game-card img {
+    aspect-ratio: 1 / 1;
+    width: 100%;
+    object-fit: cover;
   }
   
   .game-card span {
-    font-size: 13px;
+    font-size: 16px;
     line-height: 1.2;
-    margin-top: 5px;
+    margin-top: 8px;
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
-    height: 32px; /* Fixed height for 2 lines */
+    height: 38px;
   }
 
   .game-info-bar {
