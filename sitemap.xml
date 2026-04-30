@@ -5,24 +5,87 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
   <url>
-    <loc>https://slopegame-game.github.io/</loc>
+    <loc>https://doodle-jump2game.github.io/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
 
-  <url><loc>https://slopegame-game.github.io/slope-2</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://slopegame-game.github.io/slope-bike-2</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://slopegame-game.github.io/slope-snowball</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://slopegame-game.github.io/music-race</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://slopegame-game.github.io/horizon</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://slopegame-game.github.io/tunnel-rush</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://slopegame-game.github.io/slope-3</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://slopegame-game.github.io/slope-multiplayer</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://slopegame-game.github.io/slope-tunnel</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://slopegame-game.github.io/epic-skater-2</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://slopegame-game.github.io/crazy-roll-3d</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://slopegame-game.github.io/run-3</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://slopegame-game.github.io/cookie-run-ovenbreak</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://slopegame-game.github.io/temple-run-2-holi-festival</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url>
+    <loc>https://doodle-jump2game.github.io/mario-doodle-jump</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://doodle-jump2game.github.io/doodle-baseball</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://doodle-jump2game.github.io/jumping-bunny</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://doodle-jump2game.github.io/jumper</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://doodle-jump2game.github.io/jump-the-wall</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://doodle-jump2game.github.io/fnf-vs-doodle-jump-spring-v2</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://doodle-jump2game.github.io/flip-the-bottle-4</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://doodle-jump2game.github.io/disco-jumper</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://doodle-jump2game.github.io/jetpack-joyride</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://doodle-jump2game.github.io/super-falling-fred</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://doodle-jump2game.github.io/among-us-jumper</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://doodle-jump2game.github.io/doodle-jump-3d</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://doodle-jump2game.github.io/flip-master-2</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
 
 </urlset>

@@ -1,12 +1,13 @@
 User-agent: *
 Allow: /
 
-# Avoid indexing error page
+# Avoid indexing special pages
 Disallow: /404.html
+Disallow: /favorites
 
 # Avoid indexing GitHub Pages internal files
-Disallow: /README
+Disallow: /README.md
 Disallow: /LICENSE
 
 # Sitemap
-Sitemap: https://slopegame-game.github.io/sitemap.xml
+Sitemap: https://doodle-jump2game.github.io/sitemap.xml
