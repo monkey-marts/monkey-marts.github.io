@@ -463,6 +463,11 @@ footer {
   transform: translateY(0);
 }
 
+/* Bottom Nav - Hidden on Desktop, Visible on Mobile */
+.bottom-nav {
+  display: none;
+}
+
 @media (max-width: 768px) {
   .player-container { height: 400px; }
   header.top { padding: 0 15px; height: 60px; }
@@ -520,12 +525,7 @@ footer {
     text-align: center;
   }
 
-/* Bottom Nav - Mobile Exclusive */
-.bottom-nav {
-  display: none;
-}
-
-@media (max-width: 768px) {
+  /* Bottom Nav Styling */
   .bottom-nav {
     display: flex;
     position: fixed;
@@ -557,7 +557,6 @@ footer {
     width: 24px;
     height: 24px;
   }
-}
 
   .nav-item:active {
     color: var(--accent);
@@ -614,97 +613,77 @@ footer {
     font-size: 18px;
     box-shadow: 3px 3px 0 var(--border);
   }
+
+  .search-box.active {
+    display: flex;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    border-radius: 0;
+    border-left: 0;
+    border-right: 0;
+    border-top: 3px solid var(--border);
+    z-index: 1002;
+  }
+
+  .search-dropdown {
+    width: 100%;
+    border-radius: 0;
+    max-height: 80vh;
+    border-left: 0;
+    border-right: 0;
+    box-shadow: none;
+  }
 }
 
-  /* Search Dropdown - Hand-Drawn / Paper Style */
-  .search-dropdown {
-    position: absolute;
-    top: 110%;
-    left: 0;
-    width: 320px;
-    max-height: 400px;
-    background: #fff; /* Paper White */
-    border: 3px solid var(--border);
-    border-radius: 4px; /* More rigid like the site boxes */
-    z-index: 2000;
-    overflow-y: auto;
-    box-shadow: 8px 8px 0 var(--border);
-    padding: 5px 0;
-  }
+/* Search Dropdown - Hand-Drawn / Paper Style */
+.search-dropdown {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  width: 320px;
+  max-height: 400px;
+  background: #fff; /* Paper White */
+  border: 3px solid var(--border);
+  border-radius: 4px; /* More rigid like the site boxes */
+  z-index: 2000;
+  overflow-y: auto;
+  box-shadow: 8px 8px 0 var(--border);
+  padding: 5px 0;
+}
 
-  .search-item {
-    display: flex;
-    align-items: center;
-    padding: 10px 15px;
-    text-decoration: none;
-    color: var(--text);
-    transition: background 0.2s;
-    border-bottom: 2px dashed rgba(74, 58, 42, 0.1);
-  }
+.search-item {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  text-decoration: none;
+  color: var(--text);
+  transition: background 0.2s;
+  border-bottom: 2px dashed rgba(74, 58, 42, 0.1);
+}
 
-  .search-item:last-child {
-    border-bottom: none;
-  }
+.search-item:last-child {
+  border-bottom: none;
+}
 
-  .search-item:hover {
-    background: rgba(101, 163, 13, 0.1); /* Light Green Highlight */
-    color: var(--accent);
-  }
+.search-item:hover {
+  background: rgba(101, 163, 13, 0.1); /* Light Green Highlight */
+  color: var(--accent);
+}
 
-  .search-item img {
-    width: 44px;
-    height: 44px;
-    border-radius: 4px;
-    object-fit: cover;
-    margin-right: 15px;
-    border: 2px solid var(--border);
-    background: #fff;
-  }
+.search-item img {
+  width: 44px;
+  height: 44px;
+  border-radius: 4px;
+  object-fit: cover;
+  margin-right: 15px;
+  border: 2px solid var(--border);
+  background: #fff;
+}
 
-  .search-item span {
-    font-size: 19px;
-    font-weight: 700;
-    font-family: 'Patrick Hand', cursive;
-  }
-
-  @media (max-width: 768px) {
-    header.top { 
-      padding: 0 15px; 
-      height: 60px; 
-      justify-content: space-between;
-    }
-    
-    .search-box { 
-      display: none; 
-      order: 3;
-      width: 100%;
-      margin: 10px 0;
-    }
-
-    .search-box.active {
-      display: flex;
-      position: fixed;
-      top: 60px;
-      left: 0;
-      width: 100%;
-      border-radius: 0;
-      border-left: 0;
-      border-right: 0;
-      border-top: 3px solid var(--border);
-      z-index: 1002;
-    }
-
-    .search-dropdown {
-      width: 100%;
-      border-radius: 0;
-      max-height: 80vh;
-      border-left: 0;
-      border-right: 0;
-      box-shadow: none;
-    }
-    
-    .logo { 
-      margin-right: auto;
-    }
-  }
+.search-item span {
+  font-size: 19px;
+  font-weight: 700;
+  font-family: 'Patrick Hand', cursive;
 }
