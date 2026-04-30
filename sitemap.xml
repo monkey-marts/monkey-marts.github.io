@@ -5,87 +5,88 @@
         http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
 
   <url>
-    <loc>https://doodle-jump2game.github.io/</loc>
+    <loc>https://monkey-marts.github.io/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://doodle-jump2game.github.io/mario-doodle-jump</loc>
+    <loc>https://monkey-marts.github.io/mini-monkey-mart</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://doodle-jump2game.github.io/doodle-baseball</loc>
+    <loc>https://monkey-marts.github.io/idle-farming-business</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://doodle-jump2game.github.io/jumping-bunny</loc>
+    <loc>https://monkey-marts.github.io/holyday-city-tycoon</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://doodle-jump2game.github.io/jumper</loc>
+    <loc>https://monkey-marts.github.io/chicky-farm</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://doodle-jump2game.github.io/jump-the-wall</loc>
+    <loc>https://monkey-marts.github.io/jelly-bear-s-farm</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://doodle-jump2game.github.io/fnf-vs-doodle-jump-spring-v2</loc>
+    <loc>https://monkey-marts.github.io/cookie-clicker</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://doodle-jump2game.github.io/flip-the-bottle-4</loc>
+    <loc>https://monkey-marts.github.io/perfect-hotel</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://doodle-jump2game.github.io/disco-jumper</loc>
+    <loc>https://monkey-marts.github.io/digging-master</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://doodle-jump2game.github.io/jetpack-joyride</loc>
+    <loc>https://monkey-marts.github.io/bloodmoney</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://doodle-jump2game.github.io/super-falling-fred</loc>
+    <loc>https://monkey-marts.github.io/papa-s-wingeria</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://doodle-jump2game.github.io/among-us-jumper</loc>
+    <loc>https://monkey-marts.github.io/brush-jjaemu</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://doodle-jump2game.github.io/doodle-jump-3d</loc>
+    <loc>https://monkey-marts.github.io/goo-goo-gaga-clicker</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://doodle-jump2game.github.io/flip-master-2</loc>
+    <loc>https://monkey-marts.github.io/burger-clicker</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
 </urlset>
+

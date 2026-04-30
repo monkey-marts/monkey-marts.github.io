@@ -10,4 +10,4 @@ Disallow: /README.md
 Disallow: /LICENSE
 
 # Sitemap
-Sitemap: https://doodle-jump2game.github.io/sitemap.xml
+Sitemap: https://monkey-marts.github.io/sitemap.xml
