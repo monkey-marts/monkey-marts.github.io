@@ -229,12 +229,15 @@ header.top {
   background: var(--accent);
 }
 
-.play-icon {
-  width: 0;
-  height: 0;
-  border-top: 15px solid transparent;
-  border-bottom: 15px solid transparent;
-  border-left: 25px solid #fff;
+.play-svg {
+  width: 40px;
+  height: 40px;
+  fill: currentColor;
+  transition: transform 0.2s;
+}
+
+.play-button:hover .play-svg {
+  transform: scale(1.15);
 }
 
 .player-container iframe {
