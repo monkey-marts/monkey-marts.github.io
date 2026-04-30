@@ -15,11 +15,13 @@
   <meta name="robots" content="index,follow" />
   <meta name="google-site-verification" content="cNl1ps8p60yTVZE31ejrjT1wBF-YDt-fWurUoLDe4hQ" />
   <meta name="theme-color" content="#fdf8e1" />
+
+  <link rel="preload" href="./assets/among-us-jumper.webp" as="image">
   <link rel="icon" href="./assets/favicon.webp" type="image/webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="dns-prefetch" href="https://www.googletagmanager.com">
-  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Patrick+Hand&display=swap" as="style">
+  <link rel="preload" href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Patrick+Hand&display=swap&display=swap" as="style">
   <link
     href="https://fonts.googleapis.com/css2?family=Indie+Flower&family=Patrick+Hand&display=swap"
     rel="stylesheet">
@@ -120,10 +122,19 @@
 
     <main>
       <section class="player-section">
-        <div class="player-container">
-          <iframe id="game-frame" src="https://st.8games.net/7/igra-among-as-prygun/" 
-            allow="autoplay; fullscreen; gamepad; accelerometer; gyroscope; clipboard-read; clipboard-write" 
-            title="Among Us Jumper Player"></iframe>
+        
+        <div class="player-container" id="player-container">
+          <div class="play-placeholder" id="play-placeholder" style="background-image: url('./assets/among-us-jumper.webp');">
+            <button class="play-button" id="start-game-btn" aria-label="Start Game">
+              <span class="play-icon"></span>
+              PLAY NOW
+            </button>
+          </div>
+          <template id="iframe-template">
+            <iframe id="game-frame" src="https://st.8games.net/7/igra-among-as-prygun/" 
+              allow="autoplay; fullscreen; gamepad; accelerometer; gyroscope; clipboard-read; clipboard-write" 
+              title="Among Us Jumper Player"></iframe>
+          </template>
         </div>
         <div class="game-info-bar">
           <h1 class="game-title">Among Us Jumper</h1>

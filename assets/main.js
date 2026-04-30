@@ -61,6 +61,26 @@
             });
         }
 
+        // Click to Play Logic
+        const startBtn = document.getElementById('start-game-btn');
+        const placeholder = document.getElementById('play-placeholder');
+        const playerContainer = document.getElementById('player-container');
+        const iframeTemplate = document.getElementById('iframe-template');
+
+        if (startBtn && placeholder && playerContainer && iframeTemplate) {
+            const loadGame = () => {
+                const clone = iframeTemplate.content.cloneNode(true);
+                playerContainer.innerHTML = '';
+                playerContainer.appendChild(clone);
+                // Trigger reflow/focus if needed
+                const frame = playerContainer.querySelector('iframe');
+                if (frame) frame.focus();
+            };
+
+            startBtn.addEventListener('click', loadGame);
+            placeholder.addEventListener('click', loadGame);
+        }
+
         // Favorites Button Logic
         const favBtn = document.querySelector('.btn-fav');
         if (favBtn) {
